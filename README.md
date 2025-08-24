@@ -5,6 +5,8 @@
 This project implements a **Convolutional Neural Network (CNN)** model for automatic **pneumonia detection from chest X-ray images**.  
 The model is trained on a dataset split into **train / validation / test** sets and uses **threshold tuning** to improve **recall**, reducing false negatives in pneumonia detection.
 
+This project includes image preprocessing logic, a trained model, and comprehensive evaluation metrics. Detailed results can be found in the `reports` folder or in the accompanying research paper. You are welcome to test the model in your own projects, and I would greatly appreciate any feedback you may have. 
+
 ---
 
 ##  Project Structure
@@ -40,8 +42,7 @@ PNEUMONIA_DETECTION
 ├── research
 │   └── research.pdf             
 │
-├── scr                     
-│   ├── app.py                  
+├── scr                                     
 │   ├── directions.py          
 │   ├── metrics.py              
 │   ├── model.py                 
@@ -95,11 +96,11 @@ Main finding: **Threshold optimization reduced false negatives and improved Reca
 1. Clone this repository:
 ```bash
 
-git clone https://github.com/Sevak-Grigoryan/PNEUMONIA_DETECTION.git
+git clone https://github.com/Sevak-Grigoryan/Pneumonia-Detection.git
 
 ```
 ```bash
-cd PNEUMONIA_DETECTION
+cd Pneumonia-Detection
 ```
 
 2. Activate virtual environment:
@@ -113,12 +114,6 @@ py -3.10 -m venv venv
 ```
 ```bash
 pip install -r requirements.txt
-```
-
-3. Train model:
-
-```bash
-   py scr/app.py
 ```
 
 ---
