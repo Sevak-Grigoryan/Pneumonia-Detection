@@ -1,0 +1,10 @@
+numpy
+scipy
+torch
+pandas
+jupyter
+seaborn
+tensorflow
+matplotlib
+scikit-learn
+opencv-python

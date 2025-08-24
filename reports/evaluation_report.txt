@@ -1,0 +1,16 @@
+Confusion Matrix:
+[[167  67]
+ [ 38 352]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      NORMAL     0.8146    0.7137    0.7608       234
+   PNEUMONIA     0.8401    0.9026    0.8702       390
+
+    accuracy                         0.8317       624
+   macro avg     0.8274    0.8081    0.8155       624
+weighted avg     0.8305    0.8317    0.8292       624
+
+
+ROC-AUC: 0.9001
