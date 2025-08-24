@@ -68,12 +68,14 @@ PNEUMONIA_DETECTION
 
 Mathematical formulation:
 
-- **Sigmoid Output:**
+**Sigmoid Output**
+
 $$
 \hat{y} = \sigma(Wx + b) = \frac{1}{1 + e^{-(Wx+b)}}
 $$
 
-- **Binary Cross-Entropy Loss:**
+**Binary Cross-Entropy Loss**
+
 $$
 L = -\frac{1}{N} \sum_{i=1}^N \big[ y_i \log(\hat{y}_i) + (1-y_i)\log(1-\hat{y}_i) \big]
 $$
